@@ -431,7 +431,8 @@ export default function SainikExperience() {
     <main>
       <div id="pre" className={preloaderHidden ? "go" : ""} aria-hidden="true">
         <div className="in">
-          <Image src="/images/reference/logo.jpg" alt="" width={120} height={120} priority />
+          <Image src="/images/sainik-soldier-mark.png" alt="" width={120} height={120} priority />
+          <span className="preloader-brand" lang="mr">सैनिक हॉटेल</span>
           <b>FIRING UP THE TAWA…</b>
         </div>
       </div>
@@ -526,12 +527,12 @@ export default function SainikExperience() {
           <div className="eyebrow rv">Why people keep coming back</div>
           <h2 className="rv">Built for <em>appetites.</em></h2>
           <div className="pk">
-            <div className="rv"><i>₹</i><h3>Affordable Meals</h3><p>₹200–400 per person for a wholesome feast. Quality dining without breaking the bank.</p></div>
-            <div className="rv"><i>🍽️</i><h3>Generous Portions</h3><p>Full Maharashtrian &amp; North Indian plates crafted to satisfy serious appetites.</p></div>
-            <div className="rv"><i>🌙</i><h3>Outdoor Seating</h3><p>Enjoy your dinner under warm lights in our roadside open-air dining section.</p></div>
-            <div className="rv"><i>♾️</i><h3>All You Can Eat</h3><p>Generous thali refills of rassa, curry, bhakri &amp; rice cooked with local warmth.</p></div>
-            <div className="rv"><i>🛵</i><h3>Quick Delivery</h3><p>Hot meal delivery available in Chikhali (7:00 PM – 8:30 PM shift).</p></div>
-            <div className="rv"><i>👪</i><h3>Family Friendly</h3><p>Welcoming seating for family gatherings, friends &amp; local work crews.</p></div>
+            <div className="rv"><span className="perk-label">Price</span><h3>₹200–400 per person</h3><p>A full meal at Sainik Hotel typically falls in this range.</p></div>
+            <div className="rv"><span className="perk-label">From the kitchen</span><h3>Thalis &amp; full plates</h3><p>Maharashtrian and North Indian favourites, served with their sides.</p></div>
+            <div className="rv"><span className="perk-label">Seating</span><h3>Open-air tables</h3><p>Roadside seating with warm lights in the evening.</p></div>
+            <div className="rv"><span className="perk-label">With your thali</span><h3>Refills of the good stuff</h3><p>Ask for more rassa, curry, bhakri or rice with your thali.</p></div>
+            <div className="rv"><span className="perk-label">Delivery</span><h3>Evenings in Chikhali</h3><p>Delivery is available from 7:00 to 8:30 PM.</p></div>
+            <div className="rv"><span className="perk-label">For groups</span><h3>Bring everyone along</h3><p>Tables for family meals, friends and nearby work crews.</p></div>
           </div>
         </div>
       </section>
@@ -699,7 +700,7 @@ export default function SainikExperience() {
           </div>
           <footer>
             <span style={{ display: "flex", gap: 14, alignItems: "center" }}>
-              <Image src="/images/reference/logo.jpg" alt="Sainik Hotel logo" width={54} height={54} />
+              <Image src="/images/sainik-soldier-mark.png" alt="" width={54} height={54} />
               © Sainik Hotel · सैनिक हॉटेल
             </span>
             <span>KOLHAPURI · FIERY · SINCE 2019</span>
