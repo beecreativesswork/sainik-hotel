@@ -307,8 +307,14 @@ export default function SainikExperience() {
     const gallery = galleryRef.current;
     if (!section || !gallery) return;
 
+    const useSwipeGallery = window.matchMedia("(max-width: 760px), (pointer: coarse)");
     let animationFrame = 0;
     const updateGallery = () => {
+      if (useSwipeGallery.matches) {
+        section.style.removeProperty("--tables-scroll-distance");
+        return;
+      }
+
       const distance = Math.max(0, gallery.scrollWidth - gallery.clientWidth);
       const zoom = Number.parseFloat(
         window.getComputedStyle(document.documentElement).getPropertyValue("zoom"),
@@ -328,7 +334,7 @@ export default function SainikExperience() {
       });
     };
     const handleWheel = (event: WheelEvent) => {
-      if (event.ctrlKey || Math.abs(event.deltaX) > Math.abs(event.deltaY)) return;
+      if (useSwipeGallery.matches || event.ctrlKey || Math.abs(event.deltaX) > Math.abs(event.deltaY)) return;
       const scrollElement = document.scrollingElement;
       if (!scrollElement) return;
 
@@ -655,7 +661,7 @@ export default function SainikExperience() {
       <section id="tables" ref={tablesRef}>
         <div className="tables-pin">
           <div className="wrap"><div className="eyebrow rv">Full house, every day</div><h2 className="rv">Tables of <em>regulars</em></h2></div>
-          <div className="strip" ref={galleryRef} tabIndex={0} aria-label="Photo gallery. Scroll down to move horizontally through the photos.">
+          <div className="strip" ref={galleryRef} tabIndex={0} aria-label="Photo gallery. Swipe sideways on mobile or scroll vertically on desktop to see more photos.">
             {galleryImages.map((image) => (
               <figure key={image.alt}>
                 <div className="gallery-photo">
@@ -705,6 +711,7 @@ export default function SainikExperience() {
             </span>
             <span>KOLHAPURI · FIERY · SINCE 2019</span>
           </footer>
+          <p className="site-credit">Designed &amp; Developed By <em>BeeCreativess</em></p>
         </div>
       </section>
     </main>
