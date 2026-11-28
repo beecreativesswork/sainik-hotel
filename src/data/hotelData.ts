@@ -75,7 +75,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "Hearty full meal with signature rassa, bhakri, rice, chutney & fresh salad.",
     tag: "MOST POPULAR",
     featured: true,
-    image: "/images/hero_thali.jpg"
+    image: "/images/hero_thali.webp"
   },
   {
     id: "kolhapuri-sukka",
@@ -84,7 +84,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "Rich, spicy roasted Kolhapuri spices, succulent chicken & aromatic bhakri bread.",
     tag: "CHIKHALI FAVOURITE",
     featured: true,
-    image: "/images/menu_sukka.jpg"
+    image: "/images/menu_sukka.webp"
   },
   {
     id: "chinese-plate",
@@ -93,7 +93,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "Tossed over high flame with fresh greens, sizzling paneer chunks & secret house sauce.",
     tag: "CHINESE SPECIAL",
     featured: true,
-    image: "/images/menu_chinese.jpg"
+    image: "/images/menu_chinese.webp"
   },
   {
     id: "paneer-butter",
@@ -102,7 +102,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "Creamy tomato gravy with fresh paneer cubes and hot butter garlic naan.",
     tag: "CHEF RECOMMENDATION",
     featured: true,
-    image: "/images/menu_north_indian.jpg"
+    image: "/images/menu_north_indian.webp"
   },
   {
     id: "kanda-bhajji",
@@ -111,7 +111,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "Crispy fried sliced onion fritters paired with boiling hot spiced tea in glasses.",
     tag: "EVENING SPECIAL",
     featured: true,
-    image: "/images/menu_snacks.jpg"
+    image: "/images/menu_snacks.webp"
   },
   {
     id: "tambda-pandhra",

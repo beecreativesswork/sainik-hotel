@@ -82,7 +82,7 @@ export default function Hero() {
           >
             <div className="relative aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-xl border border-[#1D1B18]/10 group">
               <Image
-                src="/images/hero_thali.jpg"
+                src="/images/hero_thali.webp"
                 alt="Authentic Sainik Hotel Thali Platter in Chikhali"
                 fill
                 preload

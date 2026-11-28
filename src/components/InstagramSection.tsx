@@ -9,28 +9,28 @@ import { motion } from "framer-motion";
 export default function InstagramSection() {
   const instaPosts = [
     {
-      src: "/images/hero_thali.jpg",
+      src: "/images/hero_thali.webp",
       alt: "Sainik Hotel Maharashtrian thali platter",
       likes: "1,240",
       comments: "84",
       tag: "#SainikThali"
     },
     {
-      src: "/images/menu_sukka.jpg",
+      src: "/images/menu_sukka.webp",
       alt: "Kolhapuri chicken sukka served with bhakri",
       likes: "950",
       comments: "42",
       tag: "#KolhapuriSukka"
     },
     {
-      src: "/images/dining_rush.jpg",
+      src: "/images/dining_rush.webp",
       alt: "Outdoor dining at Sainik Hotel in Chikhali",
       likes: "1,820",
       comments: "110",
       tag: "#ChikhaliVibes"
     },
     {
-      src: "/images/menu_chinese.jpg",
+      src: "/images/menu_chinese.webp",
       alt: "Chinese wok dishes served at Sainik Hotel",
       likes: "780",
       comments: "39",

@@ -18,19 +18,19 @@ type MenuDish = {
 
 const thaliCards = [
   {
-    image: "/images/reference/mutton-thali.jpg",
+    image: "/images/reference/mutton-thali.webp",
     alt: "Mutton thali",
     title: "Mutton Thali",
     description: "Slow-cooked mutton, both rassas, bhakri, rice, sol kadhi and every little bowl that matters.",
   },
   {
-    image: "/images/reference/fish-fry-thali.jpg",
+    image: "/images/reference/fish-fry-thali.webp",
     alt: "Fish fry thali",
     title: "Fish Fry Thali",
     description: "Crisp-fried fish with red gravy, tambda rassa and a spread that stays loud till the last bite.",
   },
   {
-    image: "/images/reference/sukka-chicken.jpg",
+    image: "/images/reference/sukka-chicken.webp",
     alt: "Mutton served on black plate",
     title: "Sukka Chicken",
     description: "Dry-roasted, green-herb finished, bone-in. Straight off the fire, onto your plate.",
@@ -130,57 +130,57 @@ const heatLevels = [
 
 const galleryImages = [
   {
-    image: "/images/reference/friends-sharing-thalis.jpg",
+    image: "/images/reference/friends-sharing-thalis.webp",
     alt: "Friends sharing thalis",
     caption: "Brothers-in-arms, one thali each",
   },
   {
-    image: "/images/reference/family-table.jpg",
+    image: "/images/reference/family-table.webp",
     alt: "Family at long table",
     caption: "Family lunch, Sainik style",
   },
   {
-    image: "/images/reference/fish-thali-extra-rassa.jpg",
+    image: "/images/reference/fish-thali-extra-rassa.webp",
     alt: "Fish thali with extra bowl",
     caption: "Fish thali + extra rassa",
   },
   {
-    image: "/images/reference/friends-at-table.jpg",
+    image: "/images/reference/friends-at-table.webp",
     alt: "Group of friends at the table",
     caption: "The Sunday gang",
   },
   {
-    image: "/images/reference/family-with-kids.jpg",
+    image: "/images/reference/family-with-kids.webp",
     alt: "Family with kids eating",
     caption: "Three generations, one table",
   },
   {
-    image: "/images/reference/mutton-thali-top.jpg",
+    image: "/images/reference/mutton-thali-top.webp",
     alt: "Mutton thali top view",
     caption: "The plate that started it all",
   },
   {
-    image: "/images/reference/sainik-special-platter.jpg",
+    image: "/images/reference/sainik-special-platter.webp",
     alt: "A spicy meat dish served on a black platter",
     caption: "A Kolhapuri special, served hot",
   },
   {
-    image: "/images/reference/sainik-thali-curry.jpg",
+    image: "/images/reference/sainik-thali-curry.webp",
     alt: "A thali with curry, rice, bhakri and accompaniments",
     caption: "Bhakri, rice and rassa",
   },
   {
-    image: "/images/reference/sainik-curry-selection.jpg",
+    image: "/images/reference/sainik-curry-selection.webp",
     alt: "A close view of curries, rice and thali accompaniments",
     caption: "A little bit of everything",
   },
   {
-    image: "/images/reference/sainik-fish-thali.jpg",
+    image: "/images/reference/sainik-fish-thali.webp",
     alt: "Fish served with rice, bhakri and curries",
     caption: "Fish thali, full spread",
   },
   {
-    image: "/images/reference/sainik-thali-assortment.jpg",
+    image: "/images/reference/sainik-thali-assortment.webp",
     alt: "A Kolhapuri thali with several curries and sides",
     caption: "Every curry has a place",
   },
@@ -307,14 +307,8 @@ export default function SainikExperience() {
     const gallery = galleryRef.current;
     if (!section || !gallery) return;
 
-    const useSwipeGallery = window.matchMedia("(max-width: 760px), (pointer: coarse)");
     let animationFrame = 0;
     const updateGallery = () => {
-      if (useSwipeGallery.matches) {
-        section.style.removeProperty("--tables-scroll-distance");
-        return;
-      }
-
       const distance = Math.max(0, gallery.scrollWidth - gallery.clientWidth);
       const zoom = Number.parseFloat(
         window.getComputedStyle(document.documentElement).getPropertyValue("zoom"),
@@ -334,7 +328,7 @@ export default function SainikExperience() {
       });
     };
     const handleWheel = (event: WheelEvent) => {
-      if (useSwipeGallery.matches || event.ctrlKey || Math.abs(event.deltaX) > Math.abs(event.deltaY)) return;
+      if (event.ctrlKey || Math.abs(event.deltaX) > Math.abs(event.deltaY)) return;
       const scrollElement = document.scrollingElement;
       if (!scrollElement) return;
 
@@ -437,7 +431,7 @@ export default function SainikExperience() {
     <main>
       <div id="pre" className={preloaderHidden ? "go" : ""} aria-hidden="true">
         <div className="in">
-          <Image src="/images/sainik-soldier-mark.png" alt="" width={120} height={120} priority />
+          <Image src="/images/sainik-soldier-mark.webp" alt="" width={120} height={120} priority />
           <span className="preloader-brand" lang="mr">सैनिक हॉटेल</span>
           <b>FIRING UP THE TAWA…</b>
         </div>
@@ -448,7 +442,7 @@ export default function SainikExperience() {
       <nav aria-label="Main navigation">
         <a href="#top" className="logo" aria-label="Sainik Hotel">
           <Image
-            src="/images/sainik-soldier-mark.png"
+            src="/images/sainik-soldier-mark.webp"
             alt=""
             width={34}
             height={34}
@@ -518,7 +512,7 @@ export default function SainikExperience() {
           <p className="rv">From sizzling Kolhapuri thalis to late-night outdoor dining, Sainik Hotel brings you the rich culture of Pune roadside hotels without the premium price tag.</p>
           <p className="rv">Sainik Hotel isn’t just a place to eat; it’s a Chikhali landmark where roadside Dhaba character meets generous Maharashtrian hospitality. Serving workers, travelers, and local families every single day.</p>
           <figure className="apic rv">
-            <Image src="/images/reference/family-table.jpg" alt="Families sharing a meal at Sainik Hotel" fill sizes="(max-width: 860px) 90vw, 40vw" />
+            <Image src="/images/reference/family-table.webp" alt="Families sharing a meal at Sainik Hotel" fill sizes="(max-width: 860px) 90vw, 40vw" />
             <figcaption>Every table, every day</figcaption>
           </figure>
           <div className="facts rv">
@@ -621,7 +615,7 @@ export default function SainikExperience() {
       <section id="anat">
         <div className="wrap anat">
           <div className="hs rv" id="hs">
-            <Image src="/images/reference/thali-anatomy.jpg" alt="Thali anatomy" width={900} height={675} sizes="(max-width: 860px) 100vw, 45vw" />
+            <Image src="/images/reference/thali-anatomy.webp" alt="Thali anatomy" width={900} height={675} sizes="(max-width: 860px) 100vw, 45vw" />
             {[["23%", "26%"], ["71%", "20%"], ["51%", "46%"], ["22%", "60%"], ["79%", "70%"], ["58%", "83%"]].map(([left, top], index) => (
               <button
                 className={`dot ${activeAnatomy === index ? "on" : ""}`}
@@ -661,7 +655,7 @@ export default function SainikExperience() {
       <section id="tables" ref={tablesRef}>
         <div className="tables-pin">
           <div className="wrap"><div className="eyebrow rv">Full house, every day</div><h2 className="rv">Tables of <em>regulars</em></h2></div>
-          <div className="strip" ref={galleryRef} tabIndex={0} aria-label="Photo gallery. Swipe sideways on mobile or scroll vertically on desktop to see more photos.">
+          <div className="strip" ref={galleryRef} tabIndex={0} aria-label="Photo gallery. Scroll vertically to see all photos, or swipe sideways on mobile.">
             {galleryImages.map((image) => (
               <figure key={image.alt}>
                 <div className="gallery-photo">
@@ -699,17 +693,17 @@ export default function SainikExperience() {
             <div><b>Hours</b><p>Open all 7 days<small>Lunch 11 AM–4 PM · Dinner 7–11 PM · Local delivery 7–8:30 PM</small></p></div>
             <div><b>Call</b><p><a href="tel:08811994491">08811 994491</a><small>Call ahead for table availability or takeaway orders</small></p></div>
           </div>
-          <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
+          <div className="visit-actions">
             <a className="btn" href="https://maps.google.com/?q=Sainik+Hotel+Chikhali+Pimpri-Chinchwad+Maharashtra+411062" target="_blank" rel="noopener noreferrer">Get directions</a>
             <a className="btn ghost" href="https://www.instagram.com/sainikhotel_official" target="_blank" rel="noopener noreferrer">Follow on Instagram</a>
             <a className="btn ghost" href="#top">Back to top ↑</a>
           </div>
           <footer>
-            <span style={{ display: "flex", gap: 14, alignItems: "center" }}>
-              <Image src="/images/sainik-soldier-mark.png" alt="" width={54} height={54} />
+            <span className="footer-brand">
+              <Image src="/images/sainik-soldier-mark.webp" alt="" width={54} height={54} />
               © Sainik Hotel · सैनिक हॉटेल
             </span>
-            <span>KOLHAPURI · FIERY · SINCE 2019</span>
+            <span className="footer-tagline">KOLHAPURI · FIERY · SINCE 2019</span>
           </footer>
           <p className="site-credit">Designed &amp; Developed By <em>BeeCreativess</em></p>
         </div>

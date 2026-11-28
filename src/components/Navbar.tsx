@@ -56,7 +56,7 @@ export default function Navbar() {
             className="group flex flex-col items-center"
           >
             <Image
-              src="/images/sainik-soldier-mark.png"
+              src="/images/sainik-soldier-mark.webp"
               alt=""
               width={32}
               height={32}

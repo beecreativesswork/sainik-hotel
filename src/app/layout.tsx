@@ -25,7 +25,7 @@ const spaceMono = Space_Mono({
 
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const canonicalUrl = SITE_URL;
-const heroImageUrl = `${SITE_URL}/images/reference/mutton-thali.jpg`;
+const heroImageUrl = `${SITE_URL}/images/reference/mutton-thali.webp`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -50,10 +50,10 @@ export const metadata: Metadata = {
     siteName: "Sainik Hotel",
     images: [
       {
-        url: "/images/reference/mutton-thali.jpg",
-        width: 1024,
-        height: 1024,
-        type: "image/jpeg",
+        url: "/images/reference/mutton-thali.webp",
+        width: 675,
+        height: 900,
+        type: "image/webp",
         alt: "Sainik Hotel Thali Platter in Chikhali",
       },
     ],
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sainik Hotel — सैनिक हॉटेल | Kolhapuri Thali, Fired Up",
     description: "Sainik Hotel — fiery Kolhapuri mutton and fish thalis with tambda & pandhra rassa. Since 2019.",
-    images: ["/images/reference/mutton-thali.jpg"],
+    images: ["/images/reference/mutton-thali.webp"],
   },
   robots: {
     index: true,

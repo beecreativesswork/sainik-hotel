@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 export default function PhotoCollage() {
   const photos = [
     {
-      src: "/images/hero_thali.jpg",
+      src: "/images/hero_thali.webp",
       alt: "Sainik Hotel Signature Thali Platter",
       caption: "SIGNATURE THALI",
       location: "CHIKHALI",
@@ -15,7 +15,7 @@ export default function PhotoCollage() {
       aspect: "aspect-[16/10]",
     },
     {
-      src: "/images/menu_sukka.jpg",
+      src: "/images/menu_sukka.webp",
       alt: "Kolhapuri Chicken Sukka & Bhakri",
       caption: "HOT & FRESH",
       location: "KOLHAPURI SPICE",
@@ -23,7 +23,7 @@ export default function PhotoCollage() {
       aspect: "aspect-[4/3]",
     },
     {
-      src: "/images/dining_rush.jpg",
+      src: "/images/dining_rush.webp",
       alt: "Outdoor dining rush at Sainik Hotel",
       caption: "OUTDOOR DINING",
       location: "CHIKHALI ATMOSPHERE",
@@ -31,7 +31,7 @@ export default function PhotoCollage() {
       aspect: "aspect-[4/3]",
     },
     {
-      src: "/images/menu_chinese.jpg",
+      src: "/images/menu_chinese.webp",
       alt: "Wok Fired Hakka Noodles and Paneer Chilli",
       caption: "CHINESE SPECIALS",
       location: "WOK SELECTION",

@@ -27,7 +27,7 @@ export default function Footer() {
               </span>
               <div className="flex w-fit flex-col items-center gap-1">
                 <Image
-                  src="/images/sainik-soldier-mark.png"
+                  src="/images/sainik-soldier-mark.webp"
                   alt=""
                   width={32}
                   height={32}

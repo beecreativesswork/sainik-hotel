@@ -6,12 +6,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: SITE_URL,
       images: [
-        `${SITE_URL}/images/hero_thali.jpg`,
-        `${SITE_URL}/images/menu_sukka.jpg`,
-        `${SITE_URL}/images/menu_chinese.jpg`,
-        `${SITE_URL}/images/menu_north_indian.jpg`,
-        `${SITE_URL}/images/menu_snacks.jpg`,
-        `${SITE_URL}/images/dining_rush.jpg`,
+        `${SITE_URL}/images/hero_thali.webp`,
+        `${SITE_URL}/images/menu_sukka.webp`,
+        `${SITE_URL}/images/menu_chinese.webp`,
+        `${SITE_URL}/images/menu_north_indian.webp`,
+        `${SITE_URL}/images/menu_snacks.webp`,
+        `${SITE_URL}/images/dining_rush.webp`,
       ],
     },
   ];
