@@ -29,23 +29,27 @@ const heroImageUrl = `${SITE_URL}/images/reference/mutton-thali.webp`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Sainik Hotel — सैनिक हॉटेल | Kolhapuri Thali, Fired Up",
-  description: "Sainik Hotel — fiery Kolhapuri mutton and fish thalis with tambda & pandhra rassa. Since 2019.",
+  title: "Sainik Hotel Chikhali | Kolhapuri Mutton & Fish Thalis",
+  description: "Visit Sainik Hotel in Chikhali, Pimpri-Chinchwad for Kolhapuri mutton thali, fish thali, Chicken Kharda and Maharashtrian meals. Serving Chikhali and nearby Pune.",
   keywords: [
     "Sainik Hotel Chikhali",
-    "Restaurant in Chikhali Pune",
+    "Non-vegetarian restaurant in Chikhali",
+    "Non-veg hotel in Pune",
     "Maharashtrian restaurant in Chikhali",
-    "Non-vegetarian restaurant Chikhali",
-    "Kolhapuri chicken sukka Chikhali",
+    "Kolhapuri mutton thali in Pune",
+    "Fish thali in Pimpri-Chinchwad",
+    "Non-veg starters in Chikhali",
+    "Chicken Kharda Chikhali",
     "Restaurant in Pimpri-Chinchwad",
+    "Maharashtrian restaurant in Pune",
   ],
   authors: [{ name: "Sainik Hotel" }],
   alternates: {
     canonical: canonicalUrl,
   },
   openGraph: {
-    title: "Sainik Hotel — सैनिक हॉटेल | Kolhapuri Thali, Fired Up",
-    description: "Sainik Hotel — fiery Kolhapuri mutton and fish thalis with tambda & pandhra rassa. Since 2019.",
+    title: "Sainik Hotel Chikhali | Kolhapuri Mutton & Fish Thalis",
+    description: "Kolhapuri mutton thali, fish thali and Chicken Kharda at Sainik Hotel in Chikhali, Pimpri-Chinchwad.",
     url: canonicalUrl,
     siteName: "Sainik Hotel",
     images: [
@@ -62,8 +66,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sainik Hotel — सैनिक हॉटेल | Kolhapuri Thali, Fired Up",
-    description: "Sainik Hotel — fiery Kolhapuri mutton and fish thalis with tambda & pandhra rassa. Since 2019.",
+    title: "Sainik Hotel Chikhali | Kolhapuri Mutton & Fish Thalis",
+    description: "Kolhapuri mutton thali, fish thali and Chicken Kharda at Sainik Hotel in Chikhali, Pimpri-Chinchwad.",
     images: ["/images/reference/mutton-thali.webp"],
   },
   robots: {
@@ -110,9 +114,18 @@ const jsonLdSchema = {
       "@id": `${SITE_URL}/#restaurant`,
       name: SAINIK_HOTEL_DATA.brand,
       url: canonicalUrl,
+      description: "Kolhapuri mutton and fish thalis, Chicken Kharda and Maharashtrian meals in Chikhali, Pimpri-Chinchwad.",
       image: [heroImageUrl],
+      logo: `${SITE_URL}/images/sainik-soldier-mark.webp`,
       telephone: SAINIK_HOTEL_DATA.contact.phoneTel.replace(/^tel:/, ""),
       priceRange: SAINIK_HOTEL_DATA.metrics.priceRange,
+      areaServed: ["Chikhali", "Pimpri-Chinchwad", "Pune"],
+      keywords: [
+        "Kolhapuri mutton thali",
+        "Fish thali",
+        "Chicken Kharda",
+        "Maharashtrian meals",
+      ],
       address: {
         "@type": "PostalAddress",
         streetAddress: `${SAINIK_HOTEL_DATA.address.line1}, ${SAINIK_HOTEL_DATA.address.line2}`,
