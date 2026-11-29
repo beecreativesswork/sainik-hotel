@@ -145,6 +145,9 @@ h2 em{font-style:normal;color:var(--accent)}
 .card{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:3/4.2;background:var(--ash);transform-style:preserve-3d;transition:transform .2s;will-change:transform}
 .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
 .card:hover img{transform:scale(1.1)}
+.card.kharda-card{aspect-ratio:3/4.2}
+.card.kharda-card img{object-fit:contain;object-position:center}
+.card.kharda-card:hover img{transform:none}
 .card::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(11,9,8,.95))}
 .card .t{position:absolute;left:24px;right:24px;bottom:22px;z-index:2}
 .card .no{font-family:var(--m);font-size:12px;color:var(--turmeric);letter-spacing:.3em}

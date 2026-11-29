@@ -31,9 +31,9 @@ const thaliCards = [
   },
   {
     image: "/images/reference/sukka-chicken.webp",
-    alt: "Mutton served on black plate",
-    title: "Sukka Chicken",
-    description: "Dry-roasted, green-herb finished, bone-in. Straight off the fire, onto your plate.",
+    alt: "Chicken Kharda",
+    title: "Chicken Kharda",
+    description: "Tender chicken cooked with bold Kolhapuri spices. Straight off the fire, onto your plate.",
   },
 ];
 
@@ -47,10 +47,10 @@ const featuredDishes = [
   },
   {
     image: thaliCards[2].image,
-    alt: "Kolhapuri Sukka Chicken",
+    alt: "Chicken Kharda",
     badge: "CHIKHALI FAVOURITE",
-    title: "Kolhapuri Sukka Chicken",
-    description: "Rich, spicy roasted Kolhapuri spices, succulent chicken & aromatic bhakri bread.",
+    title: "Chicken Kharda",
+    description: "Tender chicken cooked with bold Kolhapuri spices and aromatic bhakri bread.",
   },
 ];
 
@@ -63,9 +63,9 @@ const menuDishes: MenuDish[] = [
   },
   {
     category: "Maharashtrian Specialities",
-    name: "Kolhapuri Sukka Chicken",
+    name: "Chicken Kharda",
     tag: "CHIKHALI FAVOURITE",
-    description: "Rich, spicy roasted Kolhapuri spices, succulent chicken & aromatic bhakri bread.",
+    description: "Tender chicken cooked with bold Kolhapuri spices and aromatic bhakri bread.",
   },
   {
     category: "Maharashtrian Specialities",
@@ -112,12 +112,12 @@ const menuDishes: MenuDish[] = [
 ];
 
 const anatomyStops = [
-  ["Mutton", "Bone-in mutton, slow-cooked until it lets go of the bone. The star of the plate."],
+  ["Chicken", "Tender chicken cooked with bold Kolhapuri spices. The star of the plate."],
   ["Bhakri / Roti", "Rustic flatbread — your edible spoon for scooping every last drop."],
-  ["Tambda Rassa", "The red, spicy, unlimited-in-spirit gravy. Sip it, pour it, respect it."],
+  ["Rassa", "A rich, spiced gravy served with the thali."],
   ["Rice & Sides", "Soft rice and crumbly sides to soak up the gravies."],
   ["Sol Kadhi", "Pink, tangy kokum-coconut cooler. The fire extinguisher of the thali."],
-  ["Dal & Kadhi", "Mellow bowls to balance the heat between bites."],
+  ["Alani Soup", "A light, savory soup served alongside the thali."],
 ];
 
 const heatLevels = [
@@ -544,7 +544,7 @@ export default function SainikExperience() {
           <div className="cards">
             {thaliCards.map((dish, index) => (
               <article
-                className="card rv"
+                className={`card rv ${index === 2 ? "kharda-card" : ""}`}
                 key={dish.title}
                 onPointerMove={handleCardPointerMove}
                 onPointerLeave={(event) => { event.currentTarget.style.transform = ""; }}

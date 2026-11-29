@@ -79,12 +79,12 @@ export const MENU_ITEMS: MenuItem[] = [
   },
   {
     id: "kolhapuri-sukka",
-    name: "KOLHAPURI SUKKA CHICKEN",
+    name: "CHICKEN KHARDA",
     category: "maharashtrian",
-    description: "Rich, spicy roasted Kolhapuri spices, succulent chicken & aromatic bhakri bread.",
+    description: "Tender chicken cooked with bold Kolhapuri spices and aromatic bhakri bread.",
     tag: "CHIKHALI FAVOURITE",
     featured: true,
-    image: "/images/menu_sukka.webp"
+    image: "/images/reference/sukka-chicken.webp"
   },
   {
     id: "chinese-plate",
