@@ -20,7 +20,7 @@ const thaliCards = [
   {
     image: "/images/reference/mutton-thali.webp",
     alt: "Mutton thali",
-    title: "Mutton Thali",
+    title: "Chicken Thali",
     description: "Slow-cooked mutton, both rassas, bhakri, rice, sol kadhi and every little bowl that matters.",
   },
   {
